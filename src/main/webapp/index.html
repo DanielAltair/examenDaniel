@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title></title>
+</head>
+<body>
+<h2>CUENTA BANCARIA</h2>
+<form onsubmit="return false">
+	<select id="seleccion">
+		<option value="0" disabled selected>Elija una opción</option>
+		<option value="1">Ingresar Dinero</option>
+		<option value="2">Retirar Dinero</option>
+		<option value="3">invertir Dinero</option>
+	</select>
+<label>Elija la cantidad: <input type="number" id="cantidad" min="0"></label>
+<label>Acepta nuestras condiciones<input type="checkbox" name="valida" id="validacion" onchange="validarCondiciones()"></label>
+<input type="submit" onclick="calcular()" id="boton" disabled>
+<ul id="lista" type="disc">
+<!-- Aqui es la lista donde saldrá lo que haga el usuario. -->
+</ul>
+<ol id="listaOrdenada" type="1">
+<!-- Aqui es la lista donde saldrá lo que invierta. -->
+</ol>
+<p id="dinero">Dinero en la cuenta:</p>
+<label>Cambio de divisa: <input type="submit" onclick="cambiarDivisa()"></label>
+</form>
+<script src="script.js"></script>
+</body>
+</html>
